@@ -93,9 +93,6 @@
           DRM_ACCEL_QAIC = pkgs.lib.mkForce no;
           DRM_ACCEL_IVPU = pkgs.lib.mkForce no;
 
-          # ALSA SoC framework
-          SND_SOC = no;
-
           # Entire staging driver tree
           STAGING = pkgs.lib.mkForce no;
 
@@ -156,7 +153,14 @@
           ATA_SFF = pkgs.lib.mkForce no;
           ATA = pkgs.lib.mkForce no;
 
-          # Legacy sound drivers
+          # Sound stuff
+          SND_SOC = yes;
+          SND_HDA = yes;
+          SND_HDA_INTEL = yes;
+          SND_HDA_SCODEC_CS35L41_SPI = module;
+          SPI_MASTER = yes;
+          ACPI = yes;
+          EFI = yes;
           SND_ISA = pkgs.lib.mkForce no;
           SND_PCI = pkgs.lib.mkForce no;
 
