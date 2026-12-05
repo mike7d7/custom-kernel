@@ -154,9 +154,9 @@
           ATA = pkgs.lib.mkForce no;
 
           # Sound stuff
-          SND_SOC = yes;
+          SND_SOC = module;
           SND_HDA = yes;
-          SND_HDA_INTEL = yes;
+          SND_HDA_INTEL = module;
           SND_HDA_SCODEC_CS35L41_SPI = module;
           SPI_MASTER = yes;
           ACPI = yes;
